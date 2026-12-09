@@ -1,0 +1,29 @@
+flat_id,owner_name,currency,district,heating,size_m2,rent
+1,Ms Novak,EUR,Centre,Gas,104,1350
+2,Mr Duarte,EUR,Hills,electric,87,1220
+3,Ms Ortiz,EUR,Centre,electric,108,1520
+4,Ms Ortiz,EUR,Station,Electric,57,810
+5,Ms Fischer,EUR,Centre,gas,78,
+6,Mr Kim,EUR,Hills, gas ,47,630
+7,Ms Novak,EUR,Centre,Gas,52,780
+8,Mr Kim,EUR,Harbour,elec,55,780
+4,Ms Ortiz,EUR,Station,Electric,57,810
+9,Mr Duarte,EUR,Centre,electric,59,710
+10,Mr Duarte,EUR,Hills,Electric,94,1510
+11,Mr Kim,EUR,Hills, gas ,81,
+12,Ms Novak,EUR,Harbour,electric,56,800
+13,Mr Kim,EUR,Centre,electric,109,1640
+14,Ms Lind,EUR,Station, gas ,68,920
+10,Mr Duarte,EUR,Hills,Electric,94,1510
+15,Ms Ortiz,EUR,Harbour,gas,92,1160
+16,Mr Duarte,EUR,Centre,gas,96,1260
+17,Ms Ortiz,EUR,Centre,electric,56,830
+18,Mr Duarte,EUR,Station,district heating,37,540
+19,Ms Fischer,EUR,Hills,Electric,106,
+20,Ms Fischer,EUR,Centre,district heating,37,590
+21,Ms Novak,EUR,Hills,electric,46,580
+22,Ms Lind,EUR,Harbour,Gas,43,670
+23,Ms Novak,EUR,Centre,gas,103,
+24,Mr Hale,EUR,Hills,district heating,48,710
+25,Ms Lind,EUR,Centre,elec,83,1150
+19,Ms Fischer,EUR,Hills,Electric,106,

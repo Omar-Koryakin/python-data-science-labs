@@ -1,0 +1,13 @@
+item,category,price,units,cost
+Sourdough loaf,bread,4.5,40,1.6
+Rye loaf,bread,4.2,25,1.5
+Baguette,bread,2.2,60,0.6
+Croissant,pastry,2.8,55,0.9
+Cinnamon roll,pastry,3.4,30,1.1
+Apple tart,pastry,3.9,18,1.7
+Carrot cake,cake,4.8,12,2.1
+Lemon cake,cake,4.6,15,1.9
+Brownie,cake,2.9,35,0.95
+Oat cookie,biscuit,1.5,70,0.35
+Almond biscuit,biscuit,1.8,45,0.5
+Focaccia,bread,3.6,22,1.0
